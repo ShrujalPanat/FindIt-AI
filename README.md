@@ -1,6 +1,8 @@
 <div align="center">
 
-# 🔎 FindIt AI
+<img src="./readme-assets/findit-mascot.png" alt="FindIt AI mascot" width="150" />
+
+# FindIt AI
 
 ### Find it. Claim it. Get it back.
 
@@ -10,6 +12,14 @@
 ![Frontend](https://img.shields.io/badge/Frontend-React%20%2B%20Vite-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Backend](https://img.shields.io/badge/Backend-Node.js%20%2B%20Express-3C873A?style=for-the-badge&logo=node.js&logoColor=white)
 
+</div>
+
+---
+
+## 🏠 Main Homepage
+
+<div align="center">
+  <img src="./readme-assets/findit-homepage.png" alt="FindIt AI main homepage" width="100%" />
 </div>
 
 ---
@@ -25,11 +35,6 @@ The project was built around a simple idea:
 Instead of depending only on notice boards, group chats, or word of mouth, students can use one organized platform to report lost belongings, list found items, browse reports, and submit claims.
 
 The current design is inspired by **The NorthCap University campus**, with a clean blue-and-white interface and a responsive layout.
-
-<div align="center">
-  <img src="frontend/public/ncu-campus.jpg.jpg" alt="The NorthCap University campus" width="100%" />
-  <sub>Campus visual used in the FindIt AI interface</sub>
-</div>
 
 ## ✨ Features
 
@@ -53,16 +58,6 @@ The current design is inspired by **The NorthCap University campus**, with a cle
 **Report a Lost / Found Item** → **Browse or Search** → **Find a Possible Match** → **Submit a Claim** → **Admin Review** → **Item Returned**
 
 </div>
-
-## 🖥️ Screenshots
-
-The application currently includes these main screens:
-
-- **Home** — Project introduction and quick actions to report or browse items.
-- **Report Item** — Form for submitting a lost or found item.
-- **Browse Items** — Search and explore campus lost-and-found reports.
-
-> Screenshot gallery will be added here with the original application captures.
 
 ## 🧰 Technology Stack
 
@@ -101,6 +96,9 @@ FindIt-AI/
 │   ├── index.html
 │   ├── package.json
 │   └── vite.config.js
+├── readme-assets/
+│   ├── findit-mascot.png
+│   └── findit-homepage.png
 └── README.md
 ```
 
