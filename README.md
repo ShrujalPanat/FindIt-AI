@@ -1,91 +1,195 @@
-# 🔎 FindIt AI — Campus Lost & Found
+<div align="center">
 
-> **My first website as a B.Tech CSE student — built to solve a simple campus problem with a little AI.**
+# 🔎 FindIt AI
 
-FindIt AI is an AI-powered campus Lost & Found platform designed to make it easier for students to report lost or found belongings, discover relevant items, and safely submit claims.
+### Find it. Claim it. Get it back.
 
-## 🌱 About the Project
+**An AI-assisted campus Lost & Found platform built to help students reconnect with their belongings.**
 
-I am a **first-year B.Tech Computer Science Engineering student**, and FindIt AI is my **first complete website/project**.
+![Project](https://img.shields.io/badge/Project-Campus%20Lost%20%26%20Found-3158D5?style=for-the-badge)
+![Frontend](https://img.shields.io/badge/Frontend-React%20%2B%20Vite-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Backend](https://img.shields.io/badge/Backend-Node.js%20%2B%20Express-3C873A?style=for-the-badge&logo=node.js&logoColor=white)
 
-I built this project as part of my semester work for **Session 2026–27**. The idea started with a simple question:
+</div>
 
-**“What if finding a lost item on campus could be as easy as searching for it online?”**
+---
 
-Instead of relying only on notice boards, WhatsApp groups, or word of mouth, FindIt AI brings the process into one organized web application.
+## 🏫 About FindIt AI
+
+FindIt AI is a campus-focused Lost & Found web application created to make reporting, discovering, and claiming misplaced belongings easier for students.
+
+The project was built around a simple idea:
+
+> **What if finding a lost item on campus could be as easy as searching for it online?**
+
+Instead of depending only on notice boards, group chats, or word of mouth, students can use one organized platform to report lost belongings, list found items, browse reports, and submit claims.
+
+The current design is inspired by **The NorthCap University campus**, with a clean blue-and-white interface and a responsive layout.
+
+<div align="center">
+  <img src="frontend/public/ncu-campus.jpg.jpg" alt="The NorthCap University campus" width="100%" />
+  <sub>Campus visual used in the FindIt AI interface</sub>
+</div>
 
 ## ✨ Features
 
-- 🔴 **Report Lost Items** — Report belongings that have been lost.
-- 🟢 **Report Found Items** — List items found around campus.
-- 🤖 **AI Match Assistant** — Find possible matches between lost and found items.
-- 🔍 **Search & Browse** — Search through organized Lost and Found sections.
-- 📋 **Claim Item** — Submit a claim for a found item.
-- 🔄 **3D Claim Experience** — An interactive card-flip claim flow.
-- 👤 **My Claims** — Track submitted claims and their status.
-- 🛡️ **Admin Claims** — Admins can review, approve, or reject claims.
-- 🌓 **Light / Dark Theme** — Switch between themes.
-- 📱 **Responsive UI** — Designed for desktop, tablet, and mobile.
-- 🎨 **Campus-inspired Design** — A clean blue/navy interface inspired by a college environment.
+| Feature | Description |
+|---|---|
+| 🔴 Report Lost Items | Submit details about belongings that have been lost. |
+| 🟢 Report Found Items | List items found around campus. |
+| 🤖 AI Match Assistant | Help identify possible matches between lost and found reports. |
+| 🔍 Browse & Search | Explore reports and search by item, category, or location. |
+| 📋 Claim Item | Submit a claim for a found belonging. |
+| 🔄 Interactive Claim Flow | A 3D card-flip claim experience. |
+| 👤 My Claims | Track submitted claims and their status. |
+| 🛡️ Admin Claims | Allow admins to review, approve, or reject claims. |
+| 🌓 Theme Toggle | Switch between light and dark appearance. |
+| 📱 Responsive Interface | Use the application across desktop, tablet, and mobile screens. |
 
-## 🧠 How It Works
+## 🔄 How It Works
 
-**Lost Item → Search / AI Match → Possible Found Item → Claim → Admin Review → Resolution**
+<div align="center">
 
-The goal is to replace scattered posts and messages with one organized place where students can report, search, match, and claim items.
+**Report a Lost / Found Item** → **Browse or Search** → **Find a Possible Match** → **Submit a Claim** → **Admin Review** → **Item Returned**
 
-## 🛠️ Tech Stack
+</div>
 
-- **React + Vite** — Frontend
-- **JavaScript / JSX** — Application logic and UI
-- **CSS** — Responsive design, animations, and themes
-- **Node.js + Express** — Backend/API
-- **Git & GitHub** — Version control
-- **AI matching logic** — Possible lost/found item matching
+## 🖥️ Screenshots
+
+The application currently includes these main screens:
+
+- **Home** — Project introduction and quick actions to report or browse items.
+- **Report Item** — Form for submitting a lost or found item.
+- **Browse Items** — Search and explore campus lost-and-found reports.
+
+> Screenshot gallery will be added here with the original application captures.
+
+## 🧰 Technology Stack
+
+### Frontend
+- React 19
+- Vite
+- JavaScript (ES Modules)
+- CSS
+
+### Backend
+- Node.js
+- Express 5
+- SQLite with better-sqlite3
+- bcrypt
+- CORS
+
+### Development
+- Git & GitHub
+- npm
+
+## 📁 Project Structure
+
+```text
+FindIt-AI/
+├── backend/
+│   ├── server.js
+│   ├── package.json
+│   ├── package-lock.json
+│   └── findit.db
+├── frontend/
+│   ├── public/
+│   │   ├── favicon.svg
+│   │   ├── icons.svg
+│   │   └── ncu-campus.jpg.jpg
+│   ├── src/
+│   ├── index.html
+│   ├── package.json
+│   └── vite.config.js
+└── README.md
+```
+
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js
+- npm
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/ShrujalPanat/FindIt-AI.git
+cd FindIt-AI
+```
+
+### 2. Install backend dependencies
+
+```bash
+cd backend
+npm install
+```
+
+### 3. Start the backend
+
+The backend package currently does not define a start script. Start the server directly:
+
+```bash
+node server.js
+```
+
+### 4. Install frontend dependencies
+
+Open a second terminal:
+
+```bash
+cd frontend
+npm install
+```
+
+### 5. Start the frontend
+
+```bash
+npm run dev
+```
+
+Open the local URL printed by Vite in your terminal.
 
 ## 🎓 What I Learned
 
-Building FindIt AI has been a major learning experience for me as a first-year CSE student. I got hands-on experience with:
+FindIt AI is my first complete website project as a B.Tech Computer Science and Engineering student. Building it helped me gain practical experience with:
 
-- React and component-based development
-- Frontend state management
-- Connecting frontend applications to APIs
-- Forms and validation
-- Responsive UI design
-- CSS animations and interactive interfaces
-- Authentication and user roles
-- Student and admin workflows
-- Debugging frontend/backend problems
-- Git and GitHub
-- Deploying a real web project
+- React components and frontend application structure
+- Connecting a frontend to a backend API
+- Form handling and validation
+- Authentication-related workflows
+- Database integration
+- Responsive layouts and CSS styling
+- Interactive UI elements and theme switching
+- Debugging and maintaining a full-stack project
+- Git and GitHub workflows
 
-There were plenty of bugs, broken UI changes, and moments where something worked and then stopped working. Fixing those problems became part of the learning process.
+This project was also a reminder that development involves iteration: building a feature, testing it, finding issues, and improving it.
 
-## 🚀 Future Ideas
+## 🔭 Future Improvements
 
-Some ideas I would like to explore in future versions:
+Ideas I would like to explore in future iterations:
 
 - 📸 Image-based item matching
 - 📍 Campus map and location support
 - 🔔 Notifications for possible matches and claim updates
 - 📧 Email notifications
 - 🧑‍💼 Improved admin dashboard and analytics
-- 🔐 Stronger authentication and security
-- 🏫 Multi-college support
+- 🔐 Further authentication and security improvements
+- 🏫 Support for multiple campuses
 - 📊 Lost-and-found statistics and trends
 
 ## 👨‍💻 Creator
 
 **Shrujal Panat**  
-First-Year B.Tech CSE Student  
-Session 2026–27
+First-Year B.Tech Computer Science & Engineering Student  
+The NorthCap University · Session 2026–27
 
-> **“This is my first website — built as a semester project, but also as my first step toward becoming a better developer.”**
+---
 
-## ⭐ A Small Note
+<div align="center">
 
-If you are another student learning web development, I hope this project reminds you that your first project does not have to be perfect.
+**FindIt AI — Every item has a way home.**
 
-Start with an idea, build it, break it, fix it, and keep learning.
+*Built as a student project and as a step forward in my development journey.*
 
-**FindIt AI is where my journey started. 🚀**
+</div>
